@@ -7,7 +7,8 @@ Within VisionEval models, land area is charactered by development type. Developm
 * **Town** – Typically less dense but still urbanized areas that fall outside of the UGB of MPO’s primary city or contiguous cities (e.g., small towns within the MPO).
 * **Rural** – All non-urbanized, less dense lands within the study area. This development type can include lands inside and outside the UGB (and outside the MPO boundary if the study area is larger than the MPO). Rural lands can be assumed to convert to the urbanized development types in future years, reflecting anticipated development densities.
 
-Geography is important in VE-RSPM and treated differently than in traditional urban travel models. Importantly, different model inputs are developed at different geography levels. A list of VE-RSPM inputs by geography level can be found on GitHub.  Geography is also a significant factor in how the model calculates travel supply and demand:
+Geography is important in VE-RSPM and treated differently than in traditional urban travel models. Importantly, different model inputs are developed at different geography levels. A list of VE-RSPM inputs by geography level can be downloaded from [GitHub here](https://github.com/VisionEval/VisionEval/wiki/VERSPM-Training/VE-RSPM_Inputs_by_Geo.pdf).  
+Geography is also a significant factor in how the model calculates travel supply and demand:
 
 * VE-RSPM predicts household travel based on the characteristics of the geographic area where a household resides including population density and housing type(s). 
 * Inputs can vary by geographic area and therefore can be tailored to represent the differing characteristics of an urban pattern. For example, the proportion of mixed-use development is likely to be higher in districts near the city core than in those in the urban fringe. 
