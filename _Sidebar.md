@@ -8,6 +8,7 @@
 
 # Step 1: VE Background	
  [History of Strategic Models](History-of-Strategic-Models)
+
  [VisionEval Models](VisionEval-Models)
 
 # Step 2: Geography & Years
