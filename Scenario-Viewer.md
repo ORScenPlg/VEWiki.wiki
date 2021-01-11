@@ -9,6 +9,9 @@ Each directory is essentially a copy of RSPM or VE-RPAT base model, with inputs 
 ![VERPAT Scenario Viewer](https://github.com/ORScenPlg/VETechWiki/blob/main/media/VERPAT_ScenarioViewer.jpg)
 
 
+The Viewer is broken into three parts - the Inputs (vertical bar charts) along the top row. The Outputs (vertical bar charts) just under the inputs, and the scenario data table is at the very bottom. 
+
+## **Inputs**
 The top of the scenario viewer shows scenario input levels by categories. Categories combine changes to multiple input files to help simplify a large number of scenarios. Categories can be defined by the user in the “category_config.json” file. [ screen shot of the folder structure] The default categories are the following:
 
 **Policy Factors:** These categories represent factors within local and state control.
@@ -28,3 +31,21 @@ The default settings for the scenario viewer define several levels for each of t
 * Levels 2-3: Representing more ambitious policies or higher context forecasts (i.e., higher fuel price or higher income).
 
 The levels are displayed in category bar charts, one for each Category. Note that the scenario viewer is also interactive. The user can select on or multiple of the scenario input levels to filter out their corresponding scenarios and data. 
+
+## Outputs
+Given the chosen category inputs, the web page also shows future year outcomes for the several performance measures. Unlike the scenario level inputs, these performance measures are hard-coded into the scenario viewer and cannot be easily changed. The performance measures in the scenario viewer are the following:
+* GHG Target Reduction: 2005-2038 percentage reduction in light-duty vehicle GHG emissions (beyond what is anticipated to occur due to baseline assumptions regarding improvements to vehicles and fuels). RVMPO has a 2005 - 2035 state-set GHG reduction target of 19%
+* DVMT Per Capita: daily vehicle miles of travel of residents divided by population.
+* Bike Travel Per Capita: annual miles of resident bike travel (not including recreational travel) divided by population.
+* Walk Travel Per Capita: annual residents' walk trips (not including recreation or walk to transit) divided by population.
+* Air Pollution Emissions: daily metric tons of pollutants emitted from all light-duty vehicle travel (including hydrocarbons, carbon monoxide, nitrogen dioxide, and particulates).
+* Annual Fuel Use: annual million gallons of gasoline and other fuels consumed by all light-duty vehicle travel.
+* Annual Household Vehicle Cost: average annual household cost (thousand dollars) for owning and operating light-duty vehicles (including gas, taxes, parking, registration, depreciation, maintenance, and financing).
+* Truck Delay: daily vehicle-hours of delay for heavy truck travel on area roads.
+
+Each performance measure is illustrated in a bar chart showing the range of outcome values for the selected scenarios. The bar height indicates the number of selected scenarios with that outcome value. 
+
+The model output bar charts are also interactive, and the user can select a range of values within one performance measure to see which policy choices and land use inputs result in desired outcomes. Figure 10 2 shows how a selection of the low end of the GHG emissions updates how many scenarios result in this outcome, as well as the respective categories of those scenarios.
+
+The scenario data table at the bottom (not shown) also updates to show only the scenarios resulting in the selected outcome.
+
