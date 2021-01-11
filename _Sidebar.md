@@ -14,3 +14,31 @@
 # Step 3: Land Use and Transportation Inputs
 
 [Intro](step-3-intro)
+
+# Step 4: Model Packages
+
+[blah]
+
+# Step 5: Calibration & Validation
+
+[blah]
+
+# Step 6: Target Rule
+
+[blah]
+
+# Step 7: Draft Scenario Inputs
+
+[blah]
+
+# Step 8: Draft Scenario Outputs
+
+[blah]
+
+# Step 9: Sensitivity Tests & Viewer
+
+[blah]
+
+# Step 10: Saving Final Scenarios for OSTI
+
+[blah]
