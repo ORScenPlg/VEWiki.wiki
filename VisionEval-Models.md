@@ -1,0 +1,2 @@
+VisionEval (http://visioneval.org) is a collaborative project funded by a federal pooled funds initiative led by FHWA to integrate the GreenSTEP family of models for performance-based transportation planning into a single open-source programming framework. The common framework shared between VisionEval models enables new features to be added in a ‘plug-and-play’ fashion so they can be easily shared among models.
+
