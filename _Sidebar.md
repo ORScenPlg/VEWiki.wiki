@@ -6,5 +6,10 @@
 
  [10 Steps to Develop a Model](10-Steps-to-Creating-an-Oregon-VE-Model)	
 
-# Step 1	
+# Step 1: VE Background	
  [blah](blah)
+
+# Step 2: GEOGRAPHY & YEARS
+
+# Step 3: Land Use and Transportation Inputs
+
