@@ -2,6 +2,8 @@ Deciding the study area and the analysis years are critical to the initial devel
 VisionEval models all use the same nested geographic units, which are designed to largely align with US Census tracts and MPO boundaries. VE-RSPM operates with a zonal geography, using zones or districts at the most granular level. Note that the VE-State geography is similar to VE-RSPM, albeit at different scales. Essentially, VE-State is the state version of VE-RSPM with the primary zone structure being typically a county.
 The VisionEval geography is comprised of several levels, detailed below.
 
+![VE Geography](https://github.com/ORScenPlg/VETechWiki/blob/main/media/VE_Geography.jpg)
+
 ### Region
 The region is the entire model study area, which varies by model. For example, for VE-State the region is the state. For VE-RSPM, the region can be as small as the MPO boundary or may add additional areas where the region might expand to accommodate growth by the future model year. Note that when choosing a region for VE-RSPM, the area should break along Census boundaries (typically a metropolitan classification). Large-scale characteristics that do not vary across the region are specified at the region level. Examples include fuel prices and the carbon intensities of fuels.
 ### Azones
