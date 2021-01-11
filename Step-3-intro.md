@@ -5,7 +5,7 @@ VE-RSPM inputs can be grouped into two categories, reflecting the timeline when 
 * Other assumptions and **transportation inputs** for the base and future year reflecting existing conditions and adopted local plans respectively.
 These inputs require a mix of data and decisions by the metropolitan area. Local inputs are combined with statewide assumptions provided by others.
 
-Click here for the current Oregon specific list of input files: [VE File Summary](https://github.com/VisionEval/VisionEval/wiki/VERSPM-Training/VE-RSPM_File_Summary_20190708.xlsx)
+Click here for the current Oregon specific list of input files: [VE File Summary](https://github.com/ORScenPlg/VETechWiki/blob/main/resources/VE-RSPM_File_Summary_20190708.xlsx)
 
 Figure 5 provides a one-page summary of RSPM inputs, expanding the cover graphic. It summarizes the metropolitan inputs as well as those provided by others, with a quick guide on the geographic level at which data must be provided. Inputs specified as “DEFAULT” can be customized for local conditions, or can use statewide default estimates (e.g., STS values).
 
