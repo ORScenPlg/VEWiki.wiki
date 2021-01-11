@@ -12,3 +12,6 @@ Figure 5 provides a one-page summary of RSPM inputs, expanding the cover graphic
 Appendix 1 is a detailed checklist table that outlines all of the inputs and decisions by the local metropolitan area required to operate the model. The checklist includes a line for each discrete data input or decision that is needed at the local level. The table also notes DEFAULT inputs where local data could override default values. The checklist provides MPO and local government staff and decision makers with information to estimate the local/regional level of effort required for a Strategic Assessment.
 
 Appendix 2 provides more detail including sources and approaches for collecting input data. A template set of input files for the CLMPO RSPM is provided as a companion to the User’s Guide (Attachment 1).
+
+
+
