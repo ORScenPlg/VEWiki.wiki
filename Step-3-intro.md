@@ -13,5 +13,11 @@ Appendix 1 is a detailed checklist table that outlines all of the inputs and dec
 
 Appendix 2 provides more detail including sources and approaches for collecting input data. A template set of input files for the CLMPO RSPM is provided as a companion to the User’s Guide (Attachment 1).
 
+### RSPM Demographic and Land Use Inputs
+|NAME |File |Descripton|
+|:----|:-------|:-----|
+|Demographics  |        |      | 
+|Population by age (HH & non-institutional Group Quarters)|azone_hh_pop_by_age.csv|Number of Household persons within 6 age groups by year by Azone|
+
 
 
