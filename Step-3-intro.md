@@ -15,7 +15,7 @@ Appendix 2 provides more detail including sources and approaches for collecting 
 
 
 ### OREGON Income Index
-|Index relative to 2010 for use in VE-RSPM|
+|Index relative to 2010 for use in VE-RSPM| |
 |:----|:-------|
 |2010|1|
 |2015|	1.057915|
