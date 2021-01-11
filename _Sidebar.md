@@ -16,7 +16,9 @@
 # Step 2: Geography & Years
  [Geography Overview](Geography-Overview)
 
- [VE-RSPM Geography](VE-RSPM-Geography)
+ [VE-RSPM Geography](VE--RSPM-Geography)
+
+ [VE-RSPM Inputs by Geography](https://github.com/VisionEval/VisionEval/wiki/VERSPM-Training/VE-RSPM_Inputs_by_Geo.pdf)
 
 
 # Step 3: Land Use and Transportation Inputs
