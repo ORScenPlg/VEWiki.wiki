@@ -30,7 +30,7 @@
 # Step 5: Calibration & Validation
 
 [RSPM Validation](RSPM-Validation)
-[VE-State Validation]
+[VE-State Validation](#)
 
 # Step 6: Target Rule
 
