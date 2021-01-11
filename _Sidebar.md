@@ -7,7 +7,7 @@
  [10 Steps to Develop a Model](10-Steps-to-Creating-an-Oregon-VE-Model)	
 
 # Step 1: VE Background	
- [blah](blah)
+ [History of Strategic Models](History-of-Strategic-Models)
 
 # Step 2: Geography & Years
 
