@@ -16,6 +16,9 @@
 # Step 2: Geography & Years
  [Geography Overview](Geography-Overview)
 
+ [VE-RSPM Geography](VE-RSPM-Geography)
+
+
 # Step 3: Land Use and Transportation Inputs
 
 [Intro](step-3-intro)
