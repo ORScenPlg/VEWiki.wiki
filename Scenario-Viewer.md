@@ -49,3 +49,4 @@ The model output bar charts are also interactive, and the user can select a rang
 
 The scenario data table at the bottom (not shown) also updates to show only the scenarios resulting in the selected outcome.
 
+![Selecting output in the visualizer](https://github.com/ORScenPlg/VETechWiki/blob/main/media/VERPAT_ScenarioViewer_selectoutput.jpg)
