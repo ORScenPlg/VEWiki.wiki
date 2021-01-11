@@ -19,7 +19,9 @@ The model framework disaggregates travel demand impacts at an individual househo
 
 The model iterates through the last couple of steps to balance household travel with costs. The iterative process to balance the VMT with travel costs allows congestion and other costs introduced at this step influence the amount of travel. This step balances the amount of household travel with the cost of travel and recalculates household VMT, fuel use, and GHG emissions in the process. The primary outputs of VE-RSPM are household travel, fuel and power consumption, and GHG emissions calculations, but other information is produced for households and commercial vehicles as well. The amount of commercial (light‐duty) and freight (heavy duty) travel is calculated as well as associated fuel, power consumption and GHG emissions for those vehicles.
 
-[insert modeling framework schematic]
+<p align="center">
+<img src="https://github.com/ORScenPlg/VETechWiki/blob/main/media/VE-RSPM%20Model%20Schematic.png" alt="VE-RSPM Model Schematic" width="600" height="" >
+</p>
 
 VisionEval models, particularly the more robust VE-RSPM and VE-State models, consider a large number of factors which affect the performance of transportation systems and their effects on people and the environment. The models were made with the intention of estimating and forecasting the effects of various policies and other influences on the amount of vehicle travel, the types of vehicles and fuels used, and the resulting GHG emissions among other outcomes.
 
