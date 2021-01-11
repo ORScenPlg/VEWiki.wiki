@@ -1,0 +1,14 @@
+VE-RSPM inputs can be grouped into two categories, reflecting the timeline when the data is required:
+
+* **Local land use inputs** – These include data based on the geography and the base and future year demographics and community design data used to establish the basic households, their location and attributes, otherwise known as the socio-economic data (SED). This data is needed early in the process to set-up the model framework. 
+
+* Other assumptions and **transportation inputs** for the base and future year reflecting existing conditions and adopted local plans respectively.
+These inputs require a mix of data and decisions by the metropolitan area. Local inputs are combined with statewide assumptions provided by others.
+
+Click here for the current Oregon specific list of input files: [VE File Summary](https://github.com/VisionEval/VisionEval/wiki/VERSPM-Training/VE-RSPM_File_Summary_20190708.xlsx)
+
+Figure 5 provides a one-page summary of RSPM inputs, expanding the cover graphic. It summarizes the metropolitan inputs as well as those provided by others, with a quick guide on the geographic level at which data must be provided. Inputs specified as “DEFAULT” can be customized for local conditions, or can use statewide default estimates (e.g., STS values).
+
+Appendix 1 is a detailed checklist table that outlines all of the inputs and decisions by the local metropolitan area required to operate the model. The checklist includes a line for each discrete data input or decision that is needed at the local level. The table also notes DEFAULT inputs where local data could override default values. The checklist provides MPO and local government staff and decision makers with information to estimate the local/regional level of effort required for a Strategic Assessment.
+
+Appendix 2 provides more detail including sources and approaches for collecting input data. A template set of input files for the CLMPO RSPM is provided as a companion to the User’s Guide (Attachment 1).
