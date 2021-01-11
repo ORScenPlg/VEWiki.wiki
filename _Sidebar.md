@@ -16,8 +16,6 @@
 
  [VE-RSPM Geography](VE-RSPM-Geography)
 
- [VE-RSPM Inputs by Geography](https://github.com/VisionEval/VisionEval/wiki/VERSPM-Training/VE-RSPM_Inputs_by_Geo.pdf)
-
  [Model Years](Model-Years)
 
 
