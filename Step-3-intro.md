@@ -15,6 +15,7 @@ Appendix 2 provides more detail including sources and approaches for collecting 
 
 
 ### OREGON Income Index
+Below table is the statewide income growth index to convert the input values for "azone_per_cap_inc.csv", based on their base year calculated values.
 |Index relative to 2010 for use in VE-RSPM| |
 |:----|:-------|
 |2010|1|
