@@ -11,6 +11,8 @@
 
  [VisionEval Models](VisionEval-Models)
 
+ [VisionEval Handout](https://www.oregon.gov/odot/Planning/Documents/RSPM_v4VE_FINAL%20Print%20View.pdf)
+
 # Step 2: Geography & Years
 
 # Step 3: Land Use and Transportation Inputs
