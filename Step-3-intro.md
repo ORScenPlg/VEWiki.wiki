@@ -29,7 +29,7 @@ Below table is the statewide income growth index to convert the input values for
 
 
 ### RSPM Demographic and Land Use Inputs
-|NAME |File |Descripton|
+|NAME |File |Description|
 |:----|:-------|:-----|
 |Demographics  |        |      | 
 |Population by age (HH & non-institutional Group Quarters)|azone_hh_pop_by_age.csv|Number of Household persons within 6 age groups by year by Azone|
