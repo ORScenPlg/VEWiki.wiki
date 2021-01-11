@@ -1,6 +1,6 @@
 # Overview
  
- [Intro](Intro)
+ [Home](Home)
 
  [Stakeholders](Stakeholders)
 
