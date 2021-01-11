@@ -13,6 +13,22 @@ Appendix 1 is a detailed checklist table that outlines all of the inputs and dec
 
 Appendix 2 provides more detail including sources and approaches for collecting input data. A template set of input files for the CLMPO RSPM is provided as a companion to the User’s Guide (Attachment 1).
 
+
+### OREGON Income Index
+|Index relative to 2010 for use in VE-RSPM|
+|:----|:-------|
+|2010|1|
+|2015|	1.057915|
+|2020|	1.107752|
+|2025|	1.159942|
+|2030|	1.214563|
+|2035|	1.271811|
+|2040|	1.331726|
+|2045|	1.394463|
+|2050|	1.460142|
+
+
+
 ### RSPM Demographic and Land Use Inputs
 |NAME |File |Descripton|
 |:----|:-------|:-----|
